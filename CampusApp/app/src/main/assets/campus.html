@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Campus App - Local Page</title>
+    <style>
+        :root { --bg:#ffffff; --text:#212121; --card:#E8EAF6; --primary:#3F51B5; }
+        @media (prefers-color-scheme: dark) {
+            :root { --bg:#121212; --text:#EEEEEE; --card:#1F2233; --primary:#9FA8DA; }
+        }
+        body { font-family: sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 20px; }
+        h1 { color: var(--primary); }
+        .card { background: var(--card); border-radius: 12px; padding: 16px; margin-top: 16px; }
+        button { background: var(--primary); color: var(--bg); border: 0; border-radius: 8px;
+                 padding: 12px 20px; font-size: 16px; }
+    </style>
+</head>
+<body>
+    <h1>Campus App</h1>
+    <p>This page is stored inside the app (assets folder) and shown in a WebView.</p>
+    <div class="card">
+        <h3>Why use a WebView?</h3>
+        <ul>
+            <li>Show any website inside your app</li>
+            <li>Reuse a web project on mobile</li>
+            <li>Base idea of hybrid and progressive web apps</li>
+        </ul>
+    </div>
+    <div class="card">
+        <p id="msg">JavaScript is working if this text changes.</p>
+        <button onclick="document.getElementById('msg').textContent='Hello from JavaScript!'">Tap me</button>
+    </div>
+</body>
+</html>
